@@ -25,8 +25,8 @@ const staticAssets = [
     'images/resource2.png',
     'images/getstartedcreative.jpg',
     'images/happyperson.webp',
-    'node_modules/bootstrap/dist/css/bootstrap.min.css',
-    'node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'
+    'assets/bootstrap/bootstrap.min.css',
+    'assets/bootstrap/bootstrap.bundle.min.js'
 ];
 
 self.addEventListener('install', event => {

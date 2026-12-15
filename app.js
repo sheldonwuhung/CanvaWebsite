@@ -24,7 +24,7 @@ if ('serviceWorker' in navigator) {
             }
         };
         });
-        console.log('done');
+        console.log('added');
     })
 
     .catch(error => {
