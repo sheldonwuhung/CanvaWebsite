@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Use Canva</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body class="bg-body">
+    <nav class="navbar custom-navbar">
+        <div class="container-fluid flex-column p-0">
+            <button class="button-color navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                Menu
+            </button>
+            <div class="collapse navbar-collapse justify-content-center w-100" id="mainNavigation">
+                <ul class="nav nav-tabs navbar-nav custom-nav justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">How to use Canva</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gettingstarted.html">Getting Started</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="tutorial.html">Tutorial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="practice.html">Practice</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tips.html">Tips & Resources</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="w-75 mx-auto pt-10 mb-10 text-center">
+        <div class="py-5">
+            <p class="h2">Basic Flyer Tutorial</p>
+            <video class="w-75" controls>
+                <source src="images/tut.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <a href="practice.html"><button class="px-10 py-5 my- h2 d-block mx-auto button-color rounded-pill">Practice</button></a>
+
+    </main>
+
+    <script type="module" src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -6,27 +6,52 @@
     <title>How to Use Canva</title>
     <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
 </head>
-<body>
-    <ul class="nav nav-tabs">
-        <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Active</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="#">Link</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="#">Link</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-        </li>
-    </ul>
+<body class="bg-body">
+    <nav class="navbar custom-navbar">
+        <div class="container-fluid flex-column p-0">
+            <button class="button-color navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                Menu
+            </button>
+            <div class="collapse navbar-collapse justify-content-center w-100" id="mainNavigation">
+                <ul class="nav nav-tabs navbar-nav custom-nav justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">How to use Canva</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gettingstarted.html">Getting Started</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tutorial.html">Tutorial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="practice.html">Practice</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tips.html">Tips & Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="installButton" class="nav-link" href="">Install</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-    <main>
-    <p>.</p>
+    <main class="w-75 mx-auto pt-10 mb-10 text-center">
+        <div class="text-center pb-5"><img class="img-fluid" src="images/homeheader.png"></div>
+        <p class="py-5 h3">Canva is an online graphic design tool that anyone can use to make posters, presentations, banners, and more.
+            A wide variety of people use this tool, from students to graphic designers, to teacher, and marketing professionals.
+        </p>
+        <a href="gettingstarted.html"><button class="px-10 py-5 my- h2 d-block mx-auto button-color rounded-pill">Get Started</button></a>
+
     </main>
 
-    <script src="script.js"></script>
+    <script type="module" src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
